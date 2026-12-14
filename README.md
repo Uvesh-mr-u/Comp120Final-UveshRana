@@ -11,3 +11,6 @@
 2. Student: Uvesh Rana
 3. Course: COMP120
 4. College: Centennial College
+
+## Project goal
+Help students organize assignments and study deadlines.
