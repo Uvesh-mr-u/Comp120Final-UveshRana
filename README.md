@@ -14,3 +14,6 @@
 
 ## Project goal
 Help students organize assignments and study deadlines.
+
+## Contact
+For questions or feedback, open an issue in this GitHub repository.
